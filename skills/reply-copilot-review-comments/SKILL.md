@@ -1,11 +1,6 @@
 ---
 description: Use when reviewing GitHub pull requests, unresolved review comments, current branch PR detection, r{comment ID} references in commit messages, and posting "{commit URL} で対応" replies.
 license: MIT
-metadata:
-    github-path: skills/reply-copilot-review-comments
-    github-ref: refs/heads/main
-    github-repo: https://github.com/Nao-Mk2/coding-agent-attachments
-    github-tree-sha: 857dc4fb35c07272cd9a415d874532317481e853
 name: reply-copilot-review-comments
 ---
 # Reply Copilot Review Comments
